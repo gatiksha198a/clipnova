@@ -1,0 +1,14 @@
+node_modules
+.env
+*.pyc
+__pycache__
+backend/output
+frontend/.next
+frontend/node_modules
+frontend/out
+.DS_Store
+*.log
+.vscode
+.env.local
+.env.development
+.env.production
